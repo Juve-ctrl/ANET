@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --anet-background: #f8fafc;
+  --anet-foreground: #0f172a;
+}
+
+.dark {
+  color-scheme: dark;
+  --anet-background: #020617;
+  --anet-foreground: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--anet-background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--anet-background);
+  color: var(--anet-foreground);
+  font-family: var(--font-geist-sans, Inter, ui-sans-serif, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+}
