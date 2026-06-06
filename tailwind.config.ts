@@ -1,7 +1,15 @@
 import type { Config } from "tailwindcss";
 import forms from "@tailwindcss/forms";
 
-import { animationTokens, colorTokens, radiusTokens, shadowTokens, spacingTokens, typographyTokens } from "./theme/tokens";
+import {
+  animationTokens,
+  colorTokens,
+  radiusTokens,
+  shadowTokens,
+  spacingTokens,
+  typographyTokens,
+  zIndexTokens,
+} from "./theme/tokens";
 
 const config: Config = {
   darkMode: "class",
@@ -21,6 +29,7 @@ const config: Config = {
       spacing: spacingTokens,
       borderRadius: radiusTokens,
       boxShadow: shadowTokens,
+      zIndex: zIndexTokens,
       fontFamily: typographyTokens.fontFamily,
       fontSize: typographyTokens.fontSize,
       keyframes: animationTokens.keyframes,
