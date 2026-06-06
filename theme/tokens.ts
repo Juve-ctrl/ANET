@@ -47,6 +47,13 @@ export const colorTokens = {
     emergency: "#dc2626",
     success: "#22c55e",
     info: "#3b82f6",
+    information: "#3b82f6",
+    pending: "#a855f7",
+    completed: "#16a34a",
+    cancelled: "#64748b",
+    transferred: "#0ea5e9",
+    discharged: "#059669",
+    admitted: "#2563eb",
   },
 };
 
@@ -70,6 +77,32 @@ export const shadowTokens = {
   panel: "0 16px 48px -32px rgba(15, 23, 42, 0.35)",
   focus: "0 0 0 4px rgba(6, 182, 212, 0.20)",
   emergency: "0 24px 80px -36px rgba(220, 38, 38, 0.65)",
+};
+
+export const elevationTokens = {
+  flat: "none",
+  raised: shadowTokens.panel,
+  overlay: shadowTokens.enterprise,
+  emergency: shadowTokens.emergency,
+};
+
+export const zIndexTokens = {
+  base: "0",
+  dropdown: "1000",
+  sticky: "1100",
+  overlay: "1200",
+  modal: "1300",
+  toast: "1400",
+  emergency: "1500",
+};
+
+export const layoutTokens = {
+  maxPageWidth: "90rem",
+  contentGutter: "1.5rem",
+  commandBarHeight: "4.5rem",
+  dashboardMinColumnWidth: "18rem",
+  clinicalPanelWidth: "28rem",
+  drawerWidth: "32rem",
 };
 
 export const typographyTokens = {
@@ -126,5 +159,19 @@ export const animationTokens = {
     "emergency-pulse": "emergency-pulse 1.8s ease-in-out infinite",
   },
 };
+
+export const healthcareStatusTokens = {
+  success: { label: "Success", color: colorTokens.status.success },
+  warning: { label: "Warning", color: colorTokens.status.warning },
+  critical: { label: "Critical", color: colorTokens.status.critical },
+  emergency: { label: "Emergency", color: colorTokens.status.emergency },
+  information: { label: "Information", color: colorTokens.status.information },
+  pending: { label: "Pending", color: colorTokens.status.pending },
+  completed: { label: "Completed", color: colorTokens.status.completed },
+  cancelled: { label: "Cancelled", color: colorTokens.status.cancelled },
+  transferred: { label: "Transferred", color: colorTokens.status.transferred },
+  discharged: { label: "Discharged", color: colorTokens.status.discharged },
+  admitted: { label: "Admitted", color: colorTokens.status.admitted },
+} as const;
 
 export const statusColorTokens = colorTokens.status;
